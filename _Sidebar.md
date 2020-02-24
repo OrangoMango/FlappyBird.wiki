@@ -1,3 +1,0 @@
-slidebar
-def
-we
