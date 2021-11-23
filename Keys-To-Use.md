@@ -3,5 +3,5 @@
 <ul>
 <li>'p' for pause and resume game
 <li>'F3' for development mode (You can't die and there are borders)
-<li>'spacebar' for kick the bird
+<li>'spacebar' to kick the bird
 </ul>
